@@ -1,19 +1,17 @@
 Package: nplr
 Type: Package
 Title: N-Parameter Logistic Regression
-Version: 0.1-7
-Date: 2016-12-25
-Authors@R: c(person(given="Frederic", family="Commo", role=c("aut", "cre"), email="fredcommo@gmail.com"),
-	      person(given="Brian M.", family="Bot", role="aut"))
-Maintainer: Frederic Commo <fredcommo@gmail.com>
+Version: 0.1-8
+Authors@R: c(person(given="Frederic", family="Commo", role=c("aut"), email="fredcommo@gmail.com"),
+             person(given="Brian M.", family="Bot", role="aut"),
+             person(given="Tymoteusz", family="Kwiecinski", email = "tymoteuszkwiecinski@gmail.com", role = c("aut", "cre"),
+                    comment = c(ORCID = "0009-0006-7362-9821")))
+Maintainer: Tymoteusz Kwiecinski <tymoteuszkwiecinski@gmail.com>
 Depends: methods
 Imports: stats,graphics,utils
 Suggests: RUnit,knitr
 VignetteBuilder: knitr
 Description: Performing drug response analyses and IC50 estimations using n-Parameter logistic regression. Can also be applied to proliferation analyses.
 License: GPL
-URL: https://github.com/fredcommo/nplr
+URL: https://github.com/mini-pw/nplr
 NeedsCompilation: no
-Packaged: 2015-07-25 06:25:19 UTC; fredcommo
-Author: Frederic Commo [aut, cre],
-  Brian M. Bot [aut]
